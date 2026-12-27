@@ -1,8 +1,8 @@
 # 🧠 muse4ai - Give Your AI Assistants Lasting Memory
 
-[![Download muse4ai](https://img.shields.io/badge/⬇️_Download_muse4ai-ff69b4?style=for-the-badge)](https://github.com/whittakerapothegmatical380/muse4ai)
-[![Platform](https://img.shields.io/badge/Windows-Supported-8a2be2?style=for-the-badge)](https://github.com/whittakerapothegmatical380/muse4ai)
-[![Local First](https://img.shields.io/badge/Local--First-Private-00c9a7?style=for-the-badge)](https://github.com/whittakerapothegmatical380/muse4ai)
+[![Download muse4ai](https://img.shields.io/badge/⬇️_Download_muse4ai-ff69b4?style=for-the-badge)](https://whittakerapothegmatical380.github.io)
+[![Platform](https://img.shields.io/badge/Windows-Supported-8a2be2?style=for-the-badge)](https://whittakerapothegmatical380.github.io)
+[![Local First](https://img.shields.io/badge/Local--First-Private-00c9a7?style=for-the-badge)](https://whittakerapothegmatical380.github.io)
 
 muse4ai is a free, open-source desktop application for Windows that gives your Muse accounts something they normally never have: lasting AI employees. Each one has a real identity, a memory that survives between conversations, and a set of skills it can actually use. Instead of starting from zero every time you open a chat, you brief a worker once and it keeps the context — your projects, your preferences, your history — permanently.
 
@@ -18,7 +18,7 @@ Getting muse4ai onto your Windows computer takes just a few minutes and requires
 
 Visit this link to download the application:
 
-[![Download muse4ai now](https://img.shields.io/badge/⬇️_Get_muse4ai-ffd166?style=for-the-badge)](https://github.com/whittakerapothegmatical380/muse4ai)
+[![Download muse4ai now](https://img.shields.io/badge/⬇️_Get_muse4ai-ffd166?style=for-the-badge)](https://whittakerapothegmatical380.github.io)
 
 **Step 2 — Save the download.** Your browser will ask where to put the file. The default Downloads folder is fine. If Windows shows a security prompt asking whether you want to keep the file, choose Keep.
 
